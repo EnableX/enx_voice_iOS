@@ -22,8 +22,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "enx_voice_iOS",
-            url: "https://developer.enablex.io/downloads/voice-bot/sdk/ios/enx_voice_iOS.xcframework_1.0.0.zip",
-            checksum: "9176564241fc3e268f09495dbe20bd0ec57281bc4584f5c2e232c5b1c1ee9b06"
+            url: "https://developer.enablex.io/downloads/voice-bot/sdk/ios/enx_voice_iOS.xcframework_1.0.1.zip",
+            checksum: "e53c63f09f367816f116bbae5d535ca9650c47cf1b828a94f056ae45e2eba6da"
         ),
     ]
 )

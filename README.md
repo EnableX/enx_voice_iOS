@@ -1,4 +1,4 @@
-# EnxRTCiOS
+# EnableX Voice Bot
 
 A Swift Package Manager distribution for enx_voice_iOS framework that automatically includes Starscream and SwiftProtobuf for iOS Voice bot.
 
@@ -23,7 +23,7 @@ Add this package to your iOS project:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/EnableX/enx_voice_iOS.git", from: "1.0.0")
+    .package(url: "https://github.com/EnableX/enx_voice_iOS.git", from: "1.0.1")
 ]
 ```
 
